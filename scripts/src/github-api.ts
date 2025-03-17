@@ -103,6 +103,7 @@ async function fetchAllPages<T>(url: string): Promise<T[]> {
 
 export function isBotComment(comment: GitHubComment): boolean {
   return comment.user.login === 'openhands-agent' ||
+    comment.user.login === 'openhands-ai[bot]' ||
     (comment.user.login === 'github-actions[bot]' && comment.user.type === 'Bot');
 }
 
@@ -110,7 +111,8 @@ export function isStartWorkComment(comment: GitHubComment): boolean {
   if (!isBotComment(comment)) return false;
   const lowerBody = comment.body.toLowerCase();
   return lowerBody.includes('started fixing the') ||
-    lowerBody.includes('openhands started fixing');
+    lowerBody.includes('openhands started fixing') ||
+    lowerBody.includes('openhands is working');
 }
 
 export function isSuccessComment(comment: GitHubComment): boolean {
@@ -122,7 +124,8 @@ export function isSuccessComment(comment: GitHubComment): boolean {
   const isSuccess = lowerBody.includes('a potential fix has been generated') ||
     lowerBody.includes('openhands made the following changes to resolve the issues') ||
     lowerBody.includes('successfully fixed') ||
-    lowerBody.includes('updated pull request');
+    lowerBody.includes('updated pull request') ||
+    lowerBody.includes('can click here to [continue refining the pr]');
   fs.appendFileSync('github-api.log', `[${new Date().toISOString()}] COMMENT CHECK: Bot comment - Success: ${String(isSuccess)}\nBody: ${comment.body}\n`);
   return isSuccess;
 }
