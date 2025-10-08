@@ -41,8 +41,8 @@ describe('GitHub Service', () => {
             type: 'issue',
             status: 'pr_open',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/issues/1#comment-2',
-            prUrl: 'https://api.github.com/repos/All-Hands-AI/OpenHands/pulls/2',
+            url: 'https://github.com/OpenHands/OpenHands/issues/1#comment-2',
+            prUrl: 'https://api.github.com/repos/OpenHands/OpenHands/pulls/2',
             description: 'A potential fix has been generated and a draft PR #2 has been created. Please review the changes.'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
@@ -75,7 +75,7 @@ describe('GitHub Service', () => {
             type: 'issue',
             status: 'no_pr',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/issues/1#comment-2',
+            url: 'https://github.com/OpenHands/OpenHands/issues/1#comment-2',
             description: 'The workflow to fix this issue encountered an error. Openhands failed to create any code changes.'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
@@ -108,7 +108,7 @@ describe('GitHub Service', () => {
             type: 'pr',
             status: 'failure',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/pull/1#comment-2',
+            url: 'https://github.com/OpenHands/OpenHands/pull/1#comment-2',
             description: 'The workflow to fix this issue encountered an error. Openhands failed to create any code changes.'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
@@ -140,7 +140,7 @@ describe('GitHub Service', () => {
             type: 'issue',
             status: 'no_pr',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/issues/1#comment-2',
+            url: 'https://github.com/OpenHands/OpenHands/issues/1#comment-2',
             description: 'Working on the issue...'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
@@ -170,8 +170,8 @@ describe('GitHub Service', () => {
             type: 'issue',
             status: 'pr_open',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/issues/1#comment-2',
-            prUrl: 'https://api.github.com/repos/All-Hands-AI/OpenHands/pulls/2',
+            url: 'https://github.com/OpenHands/OpenHands/issues/1#comment-2',
+            prUrl: 'https://api.github.com/repos/OpenHands/OpenHands/pulls/2',
             description: 'Created PR #2'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
@@ -201,8 +201,8 @@ describe('GitHub Service', () => {
             type: 'issue',
             status: 'pr_merged',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/issues/1#comment-2',
-            prUrl: 'https://api.github.com/repos/All-Hands-AI/OpenHands/pulls/2',
+            url: 'https://github.com/OpenHands/OpenHands/issues/1#comment-2',
+            prUrl: 'https://api.github.com/repos/OpenHands/OpenHands/pulls/2',
             description: 'Created PR #2'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
@@ -232,8 +232,8 @@ describe('GitHub Service', () => {
             type: 'issue',
             status: 'pr_closed',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/issues/1#comment-2',
-            prUrl: 'https://api.github.com/repos/All-Hands-AI/OpenHands/pulls/2',
+            url: 'https://github.com/OpenHands/OpenHands/issues/1#comment-2',
+            prUrl: 'https://api.github.com/repos/OpenHands/OpenHands/pulls/2',
             description: 'Created PR #2'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
@@ -264,8 +264,8 @@ describe('GitHub Service', () => {
             type: 'pr',
             status: 'success',
             timestamp: '2023-11-28T00:01:00Z',
-            url: 'https://github.com/All-Hands-AI/OpenHands/pull/1#comment-2',
-            description: 'OpenHands made the following changes to resolve the issues:\n\n- Fixed the bug in the code\n\nUpdated pull request https://github.com/All-Hands-AI/OpenHands/pull/1 with new patches.'
+            url: 'https://github.com/OpenHands/OpenHands/pull/1#comment-2',
+            description: 'OpenHands made the following changes to resolve the issues:\n\n- Fixed the bug in the code\n\nUpdated pull request https://github.com/OpenHands/OpenHands/pull/1 with new patches.'
           }],
           lastUpdated: '2023-11-28T00:01:00Z'
         });

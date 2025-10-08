@@ -3,7 +3,7 @@ import fetch from 'node-fetch';
 import { performance } from 'perf_hooks';
 
 const GITHUB_TOKEN = process.env['GITHUB_TOKEN'] ?? '';
-const REPO_OWNER = 'All-Hands-AI';
+const REPO_OWNER = 'OpenHands';
 const REPO_NAME = 'OpenHands';
 
 import fs from 'fs';

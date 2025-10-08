@@ -6,7 +6,7 @@
  * 
  * Prerequisites:
  * - A valid GitHub token with repo scope must be set in VITE_GITHUB_TOKEN environment variable
- * - The token must have access to the All-Hands-AI/OpenHands repository
+ * - The token must have access to the OpenHands/OpenHands repository
  * 
  * To run these tests:
  * 1. Create a .env file in the project root with:
@@ -68,7 +68,7 @@ describe('GitHub Service Integration Tests', () => {
       expect(new Date(activity.timestamp).toString()).not.toBe('Invalid Date');
 
       // Verify the URL points to the correct repository
-      expect(activity.url).toContain('All-Hands-AI/OpenHands');
+      expect(activity.url).toContain('OpenHands/OpenHands');
     }
 
     // Log some stats to help with debugging

@@ -54,7 +54,7 @@ Note: Never commit your `.env` file to version control. The `.gitignore` file al
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/All-Hands-AI/openhands-agent-monitor.git
+git clone https://github.com/OpenHands/openhands-agent-monitor.git
 cd openhands-agent-monitor
 ```
 
@@ -106,7 +106,7 @@ The application uses a caching mechanism to improve performance and security. In
 1. Set up environment:
    ```bash
    # Clone repository and install dependencies
-   git clone https://github.com/All-Hands-AI/openhands-agent-monitor.git
+   git clone https://github.com/OpenHands/openhands-agent-monitor.git
    cd openhands-agent-monitor
    npm install
    ```
